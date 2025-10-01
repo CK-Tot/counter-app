@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+    padding: 10px 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f6f6;
+    min-height: 100vh;
+}
+
+.counter {
+    background: #fff;
+    padding: 30px;
+    box-shadow: 0 10px 14px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+.count {
+    font-size: 3rem;
+    margin: 20px 0;
+    color: #0c0c0c;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+
+button {
+    padding: 10px 20px;
+    border: none;
+    font-size: 1.01rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.decrease {
+    background: #ff6b6b;
+    color: #fff;
+}
+
+.reset {
+    background: #4ecdc4;
+    color: #fff;
+}
+
+.increase {
+    background: #1dd1a1;
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+
